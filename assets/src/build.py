@@ -169,6 +169,7 @@ def terminal():
         ("cmd", "cat experience.txt"),
         ("out", "Staff Muda, KPM HMIT (Oct 2025 – Jan 2026)"),
         ("cmd", "ls certificates/"),
+        ("out", "IBCC IDSC 2026: Finalist, Honorable Mention Best Delegates"),
         ("out", "HaKI copyright, Trans TucTuc app (DJKI, 2026)"),
         ("out", "Workshop Cyber Security, Dunia Coding (Jul 2026)"),
         ("cmd", "echo $STATUS"),
